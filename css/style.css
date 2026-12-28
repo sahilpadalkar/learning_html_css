@@ -1,0 +1,37 @@
+h3{
+    color: darkblue;
+    background-color:rgb(214, 174, 155);
+    font-size: 50px;
+}
+.heading1{
+    color: blue;
+    background-color: yellow;
+}
+.heading2{
+    color: red;
+    background-color: aqua;
+    font-size: 60px;
+}
+.heading3{
+    background-color: blueviolet;
+}
+#heading_1{
+    color: chocolate;
+    background-color: antiquewhite;
+
+}
+#heading_2{
+    font-size: 60px;
+}
+#heading_3{
+    color: cadetblue;
+    background-color: azure;
+
+}
+#para1{
+    color: blueviolet;
+    background-color: aliceblue;
+}
+#para2{
+    font-size: 50px;
+}
