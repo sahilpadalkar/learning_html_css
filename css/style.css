@@ -35,3 +35,77 @@ h3{
 #para2{
     font-size: 50px;
 }
+.t_transform_uppercase{
+    text-transform: uppercase;
+}
+.t_transform_lowercase{
+    text-transform: lowercase;
+}
+.t_transform_capitalize{
+    text-transform: capitalize;
+}
+.t_center{
+    text-align: center;
+}
+.t_right{
+    text-align: right;
+}
+.t_deco_over{
+    text-decoration: overline;
+}
+.t_deco_under{
+    text-decoration: underline;
+}
+.t_deco_linethrough{
+    text-decoration: line-through;
+}
+.t_decor{
+    text-decoration: overline underline line-through;
+}
+h1{
+    background-color: rgb(223, 244, 244);
+}
+.t_indent{
+    text-indent: 100px;
+}
+.t_letter_space{
+    letter-spacing: 20px;
+}
+.t_word_space{
+    word-spacing: 10px;
+}
+.t_line_height{
+       
+       line-height: 25px;
+}
+.t_shadow1{
+    color: red;
+    text-shadow: 5px 3px 2px rgb(39, 117, 36);
+}
+.t_shadow2{
+    font-size: 50px;
+    color: rgb(156, 64, 99);
+    text-shadow: 7px 0px 3px rgb(39, 117, 36);
+}
+.t_shadow3{
+    font-size: 50px;
+    color: rgb(156, 64, 99);
+    text-shadow: 0px 5px 3px rgb(39, 117, 36);
+}
+.b_shadow1{
+    width: 300px;
+    box-shadow: 8px 9px 10px green;
+}
+.b_shadow2{
+    width: 300px;
+    box-shadow: -8px -9px 10px rgb(24, 97, 131);
+}
+.d_shadows{
+   
+    filter: drop-shadow(8px 9px 8px rgb(12, 63, 165));
+}
+img{
+     width: 300px;
+    height: 400px;
+    margin: 20px;
+}
