@@ -109,3 +109,108 @@ img{
     height: 400px;
     margin: 20px;
 }
+.f_family1{
+      font-family: cursive;
+}
+.f_family2{
+         font-family: monospace;
+}
+.f_family3{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.f_family4{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    line-height: 28px;
+}
+.f_family4{
+     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.f_weight{
+    font-width: 900;
+    font-style: italic;
+    font-size: 20px;
+}
+/*solid,*/
+.b_bord1{
+    width: 400px;
+    border: 8px solid black;
+}
+.b_bord2{
+    width: 400px;
+    border: 8px dotted black;
+}
+.b_bord3{
+    width: 400px;
+    border: 8px dashed black;
+}
+.b_bord4{
+    width: 400px;
+    border: 8px double black;
+}
+.b_bord5{
+    width: 400px;
+    border: 8px groove black;
+}
+.b_bord5{
+    width: 400px;
+    border: 8px ridge black;
+}
+.b_border_Radius1{
+    width: 400px;
+    border-radius: 200px;
+}
+.b_border_Radius2{
+    width: 400px;
+   border-top-left-radius: 80px;
+   border-top-right-radius:40px ;
+   border-bottom-right-radius: 80px;
+   border-bottom-left-radius: 40px;
+}
+.b_border_Radius3{
+    width: 400px;
+   border-radius: 20px 40px 20px 40px;
+}
+.b_border_Radius_color{
+    width: 400px;
+    border: 11px ridge black;
+    border-color: aquamarine;
+}
+.Border1{
+    border: 6px solid red;
+}
+.box_model1{
+    border: 6px solid red;
+    padding: 30px;
+}
+.box_model2{
+    border: 6px solid red;
+    padding-top: 60px;
+    padding-right: 50px;
+    padding-bottom: 40px;
+    padding-left: 200px;
+}
+.box_model3{
+    border: 6px solid red;
+    padding: 40px 80px 40px 80px;
+}
+div{
+    margin-top: 50px;
+}
+.linear1{
+    height: 400px;
+    background-color: aqua;
+}
+.linear2{
+    height: 400px;
+    background: linear-gradient(orange,white,green);
+    padding: 30px;
+}
+.radial{
+    height: 600px;
+   
+    background: radial-gradient(circle,black,red,yellow,green,blue);
+}
+.conic{
+    height: 400px;
+    background: conic-gradient(from 90deg, red,yellow,black,blue,green);
+}
